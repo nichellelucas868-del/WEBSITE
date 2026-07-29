@@ -1,0 +1,165 @@
+* 
+{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#efbb95;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#e38a8a;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo img{
+height: 200px;
+}
+
+nav {
+display:flex;
+list-style:none;
+gap:35px;
+text-align: center;
+}
+
+nav a{
+text-decoration:none;
+color:#f5eeee;
+font-weight:bold;
+padding: 15px 20px;
+border-radius: 8px;
+text-align: center;
+font-size: large;
+}
+
+nav a:hover,
+nav a:focus{
+color:#fa1647;
+}
+
+.icons i{
+margin-left:20px;
+font-size:20px;
+cursor:pointer;
+color:#555;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:60px 80px;
+background:#fde9e5;
+}
+
+.hero-text{
+width:45%;
+}
+
+.hero-text h1{
+font-size:55px;
+color:#5b3b2b;
+}
+
+p{
+    text-align: left;
+}
+
+h1{
+    text-align:center;
+}
+
+h2{
+    text-align: center;
+    font-size: 40px;
+    color: rgb(59, 7, 18);
+}
+
+h3{
+   align-content: center
+   text; border-color: aqua;
+
+}
+
+.hero-item img{
+    transition: transform 0.3s;
+
+}
+
+.hero-item img:hover {
+    transform: scale(1.05);
+}
+
+button{
+    background-color: #d9368d;
+    border:2px dotted;
+    color: #ffffff;
+    padding: 14px 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;     
+}
+
+.hero-text button {
+    background-color:pink;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+.hero-text button:hover {
+    background-color:#D4AF37;
+    color: rgb(245, 244, 241);
+    transform: scale(1.05);
+}
+
+
+.bread img{
+    border-radius: 8px;
+}
+
+.promo-banner{
+    width: 100%;
+    padding: 40px 20px;
+    position: relative;
+    text-align: center;
+}
+
+.promo-banner h1{
+    font-size: 40px;
+    color: rgb(56, 5, 41);
+    font-style: italic;
+
+}
+
+.promo-banner img{
+    width: 100%;
+    max-width: auto;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+h5 {
+font-size: 32px;
+text-align: center;
+}
+
